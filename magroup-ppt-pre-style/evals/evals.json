@@ -1,0 +1,29 @@
+{
+  "skill_name": "magroup-ppt-pre-style",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "使用Ma'groupPPT汇报风格制作PPT。我给你一个20页左右的raw PPT，内容是稀土配合物上转换发光的DFT/TDDFT计算，请重新组织成课题组汇报PPT。",
+      "expected_output": "A polished editable PPTX with a generated core-topic cover, 目录 agenda, body slides using Ma'group header/divider/page-number rules, computational-chemistry evidence layouts, formula/citation typography, and readable 14-24 pt body text.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "把这个Word初稿做成Ma'groupPPT风格的组会汇报，主题是锕系配合物自旋轨道耦合对反应能垒的影响。Word里面有摘要、方法、结果、三张图说明和参考文献。",
+      "expected_output": "A PPTX built from the Word content with generated section agenda, method/workflow slides, result/evidence slides, short Futura citations, Cambria Math formula variables, and deep-blue/red academic styling.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "使用Ma'groupPPT汇报风格制作PPT。这是一些很乱的笔记：DMRG-CASSCF, active space 30e/30o, Fe-S cluster benchmark, errors <1 kcal/mol, comparison with CASPT2 and NEVPT2, include outlook. 做一版10页左右的课题组汇报。",
+      "expected_output": "A concise 10-slide group-report PPTX that infers a coherent computational chemistry narrative from raw notes and applies all fixed cover, agenda, body-title, font, color, citation, formula, and QA rules.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "使用Ma'groupPPT汇报风格制作PPT。我有一个PDF和一份Markdown笔记，内容是分子晶体生成模型，包含扩散模型架构、CSD数据集、有效性/多样性/稳定性指标和几个生成结构案例，做成组会汇报。",
+      "expected_output": "A Ma'groupPPT-style AI chemistry deck that supports PDF and Markdown source ingestion, builds a task/data/model/results/interpretation narrative, and keeps all cover, agenda, body header, typography, citation, and QA rules.",
+      "files": []
+    }
+  ]
+}
